@@ -876,6 +876,16 @@ body.dark-mode .contact-form textarea {
     color: #f8fafc;
 }
 
+/* Memperbaiki warna teks link/tombol "Lihat Proyek" di Portofolio */
+body.dark-mode .portfolio-card a {
+    color: #60a5fa; /* Biru terang agar sangat jelas dibaca di latar gelap */
+}
+
+/* Memberikan efek saat kursor diarahkan ke tulisan tersebut (opsional) */
+body.dark-mode .portfolio-card a:hover {
+    color: #0f172a; 
+}
+
 /* ==================== */
 /* MEDIA QUERY - TABLET */
 /* Berlaku untuk layar dengan lebar maksimal 1024px */
