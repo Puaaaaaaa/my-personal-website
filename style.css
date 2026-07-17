@@ -959,11 +959,21 @@ body.dark-mode .portfolio-card a:hover {
     }
 
     .logo h1 {
+        font-size: 1.3rem;
+    }
+
+    .nav-icons {
+        gap: 16px;
+        font-size: 1.4rem;
+    }
+
+    .lang-switch {
         font-size: 1.1rem;
     }
 
     .hamburger {
         display: block;
+        font-size: 2rem;
     }
 
     .nav-links {
@@ -1149,9 +1159,22 @@ body.dark-mode .portfolio-card a:hover {
 @media screen and (max-width: 480px) {
 
     .logo h1 {
-        font-size: 0.95rem;
+        font-size: 1.15rem;
     }
 
+    .nav-icons {
+        gap: 12px;
+        font-size: 1.3rem;
+    }
+
+    .lang-switch {
+        font-size: 1rem;
+    }
+
+    .hamburger {
+        font-size: 1.8rem;
+    }
+    
     .name {
         font-size: 1.9rem;
     }
