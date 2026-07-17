@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fuad Ali Zurriyat - Personal Website</title>
+    <link rel="stylesheet" href="style.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="apple-touch-icon" sizes="180x180" href="favicon_io/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon_io/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon_io/favicon-16x16.png">
+    <link rel="manifest" href="favicon_io/site.webmanifest">
+</head>
+<body>
+
+    <header class="navbar">
+        
+        <div class="logo">
+            <h1>My Personal Website</h1>
+        </div>
+
+        <nav class="nav-links">
+            <a href="#beranda" class="active" data-i18n="nav_home">Beranda</a>
+            <a href="#tentang" data-i18n="nav_about">Tentang</a>
+            <a href="#pendidikan" data-i18n="nav_edu">Pendidikan</a>
+            <a href="#prestasi" data-i18n="nav_awards">Prestasi</a>
+            <a href="#portofolio" data-i18n="nav_portfolio">Portofolio</a>
+            <a href="#galeri" data-i18n="nav_gallery">Galeri</a>
+            <a href="#kontak" data-i18n="nav_contact">Kontak</a>
+        </nav>
+        
+        <div class="nav-icons">
+            <div class="lang-switch lang-btn">
+                <i class='bx bx-globe'></i> <span id="lang-text">ID</span>
+            </div>
+            <div class="theme-switch">
+                <i class='bx bx-moon theme-toggle'></i>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <i class='bx bx-menu'></i>
+            </div>
+        </div>
+
+    </header>
+
+
+    <main id="beranda" class="hero-section">
+
+        <div class="hero-text">
+
+            <p class="greeting" data-i18n="hero_greeting">Halo, Saya</p>
+            <h1 class="name">Fuad Ali Zurriyat</h1>
+            <h2 class="title" data-i18n="hero_role">Mahasiswa Teknik Informatika</h2>
+            <p class="location" data-i18n="hero_location">
+                <i class='bx bx-map'></i> BTP, Makassar, Sulawesi Selatan, Indonesia
+            </p>
+
+            <div class="hero-buttons">
+                <a href="source/cv-fuad-lengkap.pdf" download="CV_Fuad_Ali_Zurriyat.pdf" class="btn-primary" style="text-decoration: none;">
+                    <i class='bx bx-download'></i> <span data-i18n="btn_cv">Unduh CV</span>
+                </a>
+                <a href="#kontak" class="btn-secondary" style="text-decoration: none;">
+                    <i class='bx bx-phone'></i> <span data-i18n="btn_contact">Hubungi Saya</span>
+                </a>
+            </div>
+
+            <div class="social-links">
+                <a href="https://www.linkedin.com/in/fuad-ali-zurriyat-603a10389" class="social-icon" target="_blank" rel="noopener noreferrer"><i class='bx bxl-linkedin'></i></a>
+                <a href="mailto:fuadalizurriyat@gmail.com" class="social-icon"><i class='bx bx-envelope'></i></a>
+            </div>
+
+        </div>
+
+        <div class="hero-image">
+            <div class="profile-circle">
+                <img src="source/foto-profil.jpeg" alt="Profile Image">
+            </div>
+        </div>
+
+    </main>
+
+
+    <section id="tentang" class="about-section">
+        
+        <div class="section-title">
+            <h2 data-i18n="title_about">Tentang Saya</h2>
+            <div class="underline"></div>
+        </div>
+
+        <div class="about-content">
+            <div class="about-card">
+                <p data-i18n="about_text">
+                    Mahasiswa Teknik Informatika Universitas Hasanuddin dengan minat besar dalam dunia teknologi dan pemrograman. Sebagai anggota GDGoC Unhas dan Coder Institute, saya terbiasa aktif berkolaborasi dalam komunitas untuk memperluas wawasan teknis dan mengasah kemampuan problem-solving. Berdedikasi untuk memberikan kontribusi nyata melalui kerja tim dan pembelajaran berkelanjutan.
+                </p>
+            </div>
+        </div>
+
+    </section>
+
+
+    <section id="pendidikan" class="education-section">
+        
+        <div class="section-title">
+            <h2 data-i18n="title_edu">Pendidikan</h2>
+            <div class="underline"></div>
+        </div>
+
+        <div class="timeline">
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">
+                        <i class='bx bx-calendar'></i> <span data-i18n="edu_date">2025 - Sekarang</span>
+                    </div>
+                    <h3 class="timeline-institution">
+                        <i class='bx bxs-graduation'></i> <span data-i18n="edu_institution">Universitas Hasanuddin</span>
+                    </h3>
+                    <h4 class="timeline-major" data-i18n="edu_major">Program Studi Teknik Informatika</h4>
+                    <p class="timeline-text" data-i18n="edu_description">
+                        Mempelajari fondasi ilmu komputer, struktur data, dan analisis sistem. Mengembangkan keterampilan teknis dan kemampuan kolaborasi tim melalui keaktifan dalam organisasi teknologi mahasiswa seperti GDGoC Unhas. Mahasiswa Teknik Informatika yang telah menjalani 2 semester dengan fokus pada dasar pemrograman, sistem digital, serta implementasi praktis pengembangan web dan pembuatan proyek digital.
+                    </p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">
+                        <i class='bx bx-calendar'></i> 2018 - 2024
+                    </div>
+                    <h3 class="timeline-institution">
+                        <i class='bx bxs-graduation'></i> MAS IMMIM
+                    </h3>
+                    <h4 class="timeline-major" data-i18n="edu_major2">Jurusan Matematika dan Ilmu Pengetahuan Alam</h4>
+                    <p class="timeline-text" data-i18n="edu_description2">
+                        Membangun fondasi akademik yang kuat dan latihan kedisplinan diri, serta aktif dalam berbagai kegiatan internal sekolah berupa perlombaan dan kepanitiaan untuk melatih kemampuan komunikasi, manajemen waktu, dan problem solving.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+
+    <section id="prestasi" class="awards-section">
+        
+        <div class="section-title">
+            <h2 data-i18n="title_awards">Prestasi & Penghargaan</h2>
+            <div class="underline"></div>
+        </div>
+
+        <div class="awards-grid">
+
+            <div class="award-card">
+                <div class="award-icon">
+                    <i class='bx bx-trophy'></i>
+                </div>
+                <div class="award-info">
+                    <span class="award-year">2026</span>
+                    <h3 class="award-title" data-i18n="awards_title">Juara 1 Hifdzhil Qur'an 10 Juz MTQM</h3>
+                    <p class="award-issuer" data-i18n="award_issuer">Universitas Hasanuddin</p>
+                </div>
+            </div>
+
+            <div class="award-card">
+                <div class="award-icon">
+                    <i class='bx bx-award'></i>
+                </div>
+                <div class="award-info">
+                    <span class="award-year">2026</span>
+                    <h3 class="award-title">Best Member 3 Learning Path Front-end</h3>
+                    <p class="award-issuer">Google Developer Group on Campus Unhas</p>
+                </div>
+            </div>
+
+            <div class="award-card">
+                <div class="award-icon">
+                    <i class='bx bx-award'></i>
+                </div>
+                <div class="award-info">
+                    <span class="award-year">2026</span>
+                    <h3 class="award-title">Best Member 3 Learning Path Back-end</h3>
+                    <p class="award-issuer">Google Developer Group on Campus Unhas</p>
+                </div>
+            </div>
+
+            <div class="award-card">
+                <div class="award-icon">
+                    <i class='bx bx-trophy'></i>
+                </div>
+                <div class="award-info">
+                    <span class="award-year">2025</span>
+                    <h3 class="award-title" data-i18n="awards_title2">Juara 3 Hifdzhil Qur'an UFTC</h3>
+                    <p class="award-issuer" data-i18n="award_issuer">Universitas Hasanuddin</p>
+                </div>
+            </div>
+
+            <div class="award-card">
+                <div class="award-icon">
+                    <i class='bx bx-award'></i>
+                </div>
+                <div class="award-info">
+                    <span class="award-year">2024</span>
+                    <h3 class="award-title" data-i18n="awards_title3">Santri Terbaik Asrama Al-Ghazali</h3>
+                    <p class="award-issuer">MAS IMMIM</p>
+                </div>
+            </div>
+
+            <div class="award-card">
+                <div class="award-icon">
+                    <i class='bx bx-award'></i>
+                </div>
+                <div class="award-info">
+                    <span class="award-year">2023</span>
+                    <h3 class="award-title" data-i18n="awards_title4">Santri Teladan 1 Kelas XI MA MIPA</h3>
+                    <p class="award-issuer">MAS IMMIM</p>
+                </div>
+            </div>
+
+            <div class="award-card">
+                <div class="award-icon">
+                    <i class='bx bx-award'></i>
+                </div>
+                <div class="award-info">
+                    <span class="award-year">2023</span>
+                    <h3 class="award-title" data-i18n="awards_title5">Menyelesaikan Setoran Al-Qur'an 30 Juz</h3>
+                    <p class="award-issuer">MAS IMMIM</p>
+                </div>
+            </div>
+
+            <div class="award-card">
+                <div class="award-icon">
+                    <i class='bx bx-trophy'></i>
+                </div>
+                <div class="award-info">
+                    <span class="award-year">2023</span>
+                    <h3 class="award-title" data-i18n="awards_title6">Juara 1 Hifdzhil Qur'an 2 Juz Fadeli Luran Cup</h3>
+                    <p class="award-issuer">MAS IMMIM</p>
+                </div>
+            </div>
+
+            <div class="award-card">
+                <div class="award-icon">
+                    <i class='bx bx-trophy'></i>
+                </div>
+                <div class="award-info">
+                    <span class="award-year">2022</span>
+                    <h3 class="award-title" data-i18n="awards_title7">Juara Harapan 2 Fisika Terintegrasi KSM Tingkat Kota</h3>
+                    <p class="award-issuer" data-i18n="award_issuer2">Kementrian Agama Republik Indonesia</p>
+                </div>
+            </div>
+
+            <div class="award-card">
+                <div class="award-icon">
+                    <i class='bx bx-trophy'></i>
+                </div>
+                <div class="award-info">
+                    <span class="award-year">2022</span>
+                    <h3 class="award-title" data-i18n="awards_title8">Juara 1 Ceramah Bahasa Arab ILITYUM</h3>
+                    <p class="award-issuer">MAS IMMIM</p>
+                </div>
+            </div>
+        </div>
+
+        </div> <div class="awards-action">
+            <a href="https://drive.google.com/drive/folders/1y87uxBLk0K1Y4-fuXZ5E6Z80jagwk9J8?usp=sharing" target="_blank" rel="noopener noreferrer" class="btn-primary" style="text-decoration: none;">
+                <i class='bx bx-certification'></i> <span data-i18n="btn_cert">Lihat Sertifikat</span>
+            </a>
+        </div>
+
+    </section>
+
+
+    <section id="portofolio" class="portfolio-section">
+        
+        <div class="section-title">
+            <h2 data-i18n="title_portfolio">Portofolio</h2>
+            <div class="underline"></div>
+        </div>
+
+        <div class="portfolio-grid">
+            
+            <div class="portfolio-card">
+                <img src="source/httpsgdgoc-unhas-final.web.app.png" alt="Web Development" class="portfolio-img">
+                <div class="portfolio-content">
+                    <h3 class="portfolio-title" data-i18n="portfolio_title">Website GDGoC Unhas</h3>
+                    <p class="portfolio-desc" data-i18n="portfolio_desc">Website untuk memperkenalkan organisasi GDGoC Unhas kepada para mahasiswa baru khususnya mahasiswa Teknik Informatika.</p>
+                    
+                    <div class="portfolio-tags">
+                        <span class="tag">HTML CSS</span>
+                        <span class="tag">JavaScript</span>
+                        <span class="tag">Firebase</span>
+                    </div>
+
+                    <a href="https://gdgoc-unhas-final.web.app" target="_blank" rel="noopener noreferrer" class="btn-outline">
+                        <i class='bx bx-link-external'></i> <span data-i18n="btn_project">Lihat Proyek</span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="portfolio-card">
+                <img src="source/simple-teachable-machine-webcam.png" alt="Data & System" class="portfolio-img">
+                <div class="portfolio-content">
+                    <h3 class="portfolio-title">Teachable Machine Webcam</h3>
+                    <p class="portfolio-desc" data-i18n="portfolio_desc2">Aplikasi berbasis webcam yang dapat mendeteksi angka yang ditunjukkan oleh jari menggunakan teachable machine.</p>
+                    
+                    <div class="portfolio-tags">
+                        <span class="tag">Machine Learning</span>
+                        <span class="tag">TensorFlow.js</span>
+                    </div>
+
+                    <a href="https://teachable-machine-webcam-xi.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn-outline">
+                        <i class='bx bx-link-external'></i> <span data-i18n="btn_project">Lihat Proyek</span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="portfolio-card">
+                <img src="source/desain-learnadapt.png" alt="Mobile App" class="portfolio-img">
+                <div class="portfolio-content">
+                    <h3 class="portfolio-title">LearnAdapt Mobile Design</h3>
+                    <p class="portfolio-desc" data-i18n="portfolio_desc3">Rancangan desain antarmuka mobile untuk aplikasi pembelajaran adaptif bernama LearnAdapt.</p>
+
+                    <div class="portfolio-tags">
+                        <span class="tag">UI/UX Design</span>
+                        <span class="tag">Figma</span>
+                    </div>
+
+                    <a href="https://www.figma.com/proto/DIiEA5wesC9RU97Na3u5Y7/LearnAdapt?node-id=153-616&p=f&t=uOJw5qz7M7tBgRez-0&scaling=contain&content-scaling=fixed&page-id=153%3A616&fuid=1649686465082315824" target="_blank" rel="noopener noreferrer" class="btn-outline">
+                        <i class='bx bx-link-external'></i> <span data-i18n="btn_project">Lihat Proyek</span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="portfolio-card">
+                <img src="source/video-animasi-2d.png" alt="Video Animation" class="portfolio-img">
+                <div class="portfolio-content">
+                    <h3 class="portfolio-title" data-i18n="portfolio_title2">Video Animasi 2D</h3>
+                    <p class="portfolio-desc" data-i18n="portfolio_desc4">Animasi 2D sederhana untuk mengedukasi mahasiswa mengenai dampak begadang terhadap kehidupan.</p>
+
+                    <div class="portfolio-tags">
+                        <span class="tag">Canva</span>
+                        <span class="tag">Adobe</span>
+                        <span class="tag">YouTube</span>
+                    </div>
+
+                    <a href="https://youtu.be/kT7Orjck-5g" target="_blank" rel="noopener noreferrer" class="btn-outline">
+                        <i class='bx bx-link-external'></i> <span data-i18n="btn_project">Lihat Proyek</span>
+                    </a>
+                </div>
+            </div>
+
+             <div class="portfolio-card">
+                <img src="source/Gemini_Generated_Image_y2ps03y2ps03y2ps.png" alt="Personal Website" class="portfolio-img">
+                <div class="portfolio-content">
+                    <h3 class="portfolio-title">My Personal Website</h3>
+                    <p class="portfolio-desc" data-i18n="portfolio_desc5">Sebuah website pribadi yang menampilkan informasi tentang saya meliputi prestasi, portofolio, galeri dan kontak.</p>
+
+                    <div class="portfolio-tags">
+                        <span class="tag">HTML CSS</span>
+                        <span class="tag">JavaScript</span>
+                    </div>
+
+                    <a class="btn-outline" style="cursor: pointer;">
+                        <i class='bx bx-link-external'></i> <span data-i18n="btn_project">Lihat Proyek</span>
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <section id="galeri" class="gallery-section">
+        
+        <div class="section-title">
+            <h2 data-i18n="title_gallery">Galeri</h2>
+            <div class="underline"></div>
+        </div>
+
+        <div class="gallery-grid">
+
+            <div class="gallery-item">
+                <img src="source/foto-juara-uftc.jpeg" alt="UFTC 2025">
+            </div>
+
+             <div class="gallery-item">
+                <img src="source/foto-juara-mtqm.jpeg" alt="MTQM 2026">
+            </div>
+            
+            <div class="gallery-item">
+                <img src="source/foto-wisuda-tahfidzh.jpeg" alt="Wisuda Tahfidzh">
+            </div>
+
+            <div class="gallery-item">
+                <img src="source/foto-pas-mtqm26(1).jpeg" alt="Presentasi Proyek">
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <section id="kontak" class="contact-section">
+        
+        <div class="section-title">
+            <h2 data-i18n="title_contact">Hubungi Saya</h2>
+            <div class="underline"></div>
+        </div>
+
+        <div class="contact-grid">
+            
+            <div class="contact-card">
+                <h3 data-i18n="contact_info">Informasi Kontak</h3>
+                
+                <div class="contact-item">
+                    <div class="contact-icon"><i class='bx bx-envelope'></i></div>
+                    <div class="contact-text">
+                        <span class="contact-label">Email</span>
+                        <a href="mailto:fuadalizurriyat@gmail.com" class="contact-value">fuadalizurriyat@gmail.com</a>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-icon"><i class='bx bx-phone'></i></div>
+                    <div class="contact-text">
+                        <span class="contact-label" data-i18n="contact_phone">Telepon</span>
+                        <span class="contact-value">082299944263</span>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-icon"><i class='bx bxl-linkedin'></i></div>
+                    <div class="contact-text">
+                        <span class="contact-label">LinkedIn</span>
+                        <a href="https://www.linkedin.com/in/fuad-ali-zurriyat-603a10389" target="_blank" rel="noopener noreferrer" class="contact-value">www.linkedin.com/in/fuad-ali-zurriyat-603a10389</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-card">
+                <h3 data-i18n="contact_message">Kirim Pesan</h3>
+                
+                <form action="#" class="contact-form" id="contactForm">
+                    <div class="input-group">
+                        <label for="name" data-i18n="contact_name">Nama</label>
+                        <input type="text" id="name" placeholder="Nama Anda" data-i18n="place_name" required>
+                    </div>
+                    
+                    <div class="input-group">
+                        <label for="email" data-i18n="contact_email">Email</label>
+                        <input type="email" id="email" placeholder="email@contoh.com" data-i18n="place_email" required>
+                    </div>
+                    
+                    <div class="input-group">
+                        <label for="message" data-i18n="contact_message2">Pesan</label>
+                        <textarea id="message" rows="4" placeholder="Tulis pesan Anda..." data-i18n="place_message" required></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn-submit">
+                        <i class='bx bx-send'></i> <span data-i18n="contact_message3">Kirim Pesan</span>
+                    </button>
+                </form>
+            </div>
+
+        </div>
+    </section>
+
+
+    <footer class="footer">
+        <div class="footer-container">
+            
+            <div class="footer-left">
+                <h3 class="footer-name">Fuad Ali Zurriyat</h3>
+                <p class="footer-role" data-i18n="hero_role">Mahasiswa Teknik Informatika</p>
+            </div>
+
+            <div class="footer-center">
+                <p>&copy; 2026 Fuad Ali Zurriyat. <span data-i18n="footer_copyright">Hak Cipta Dilindungi.</span></p>
+                <p data-i18n="footer_made">Dibuat dengan <span class="heart">❤️</span> di Makassar</p>
+            </div>
+
+            <div class="footer-right">
+                <a href="mailto:fuadalizurriyat@gmail.com" class="footer-link">Email</a>
+                <a href="https://www.linkedin.com/in/fuad-ali-zurriyat-603a10389" target="_blank" rel="noopener noreferrer" class="footer-link">LinkedIn</a>
+            </div>
+
+        </div>
+    </footer>
+
+    <div id="lightbox" class="lightbox">
+        <span class="close-lightbox"><i class='bx bx-x'></i></span>
+        <img class="lightbox-img" src="" alt="Pop-up Image">
+    </div>
+
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>
