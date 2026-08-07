@@ -66,7 +66,6 @@ body {
     gap: 20px;
     font-size: 1.2rem;
     color: #4b5563;
-    cursor: pointer;
     border-radius: 8px;
 }
 
@@ -194,7 +193,6 @@ body {
     display: flex;
     justify-content: flex-end;
     align-items: center;
-    cursor: default;
 }
 
 .profile-circle {
@@ -734,7 +732,6 @@ body {
     border-radius: 8px;
     font-size: 1.05rem;
     font-weight: 600;
-    cursor: pointer;
     transition: all 0.3s ease;
 }
 
@@ -1221,6 +1218,61 @@ body.dark-mode .portfolio-card a:hover {
     .footer-right {
         flex-direction: column;
         gap: 12px;
+    }
+}
+
+/* ========================================== */
+/* FITUR CUSTOM CURSOR (GAYA FIGMA PROTOTYPE) */
+/* ========================================== */
+
+/* Hanya terapkan jika perangkat menggunakan mouse (Desktop/Laptop) */
+@media (pointer: fine) {
+    /* Sembunyikan kursor panah bawaan di semua elemen yang bisa diklik */
+    body, a, button, .gallery-item, .lang-switch, .theme-switch, .hamburger, .close-lightbox {
+        cursor: none !important;
+    }
+    
+    /* Kembalikan kursor teks saat diarahkan ke form input agar pengunjung tidak bingung */
+    input, textarea {
+        cursor: text !important;
+    }
+
+    .custom-cursor {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 32px;
+        height: 32px;
+        background-color: rgba(47, 107, 255, 0.2); /* Biru transparan */
+        border: 2px solid rgba(47, 107, 255, 0.6);
+        border-radius: 50%;
+        pointer-events: none; /* Sangat penting: agar kursor tidak memblokir klik kita */
+        z-index: 99999; /* Pastikan selalu berada di lapisan paling atas */
+        opacity: 1;
+        /* Animasi mulus saat kursor membesar/mengecil */
+        transition: width 0.2s ease, height 0.2s ease, background-color 0.2s ease, border-color 0.2s ease, opacity 0.2s ease;
+    }
+
+    /* Efek membesar saat kursor diarahkan ke link atau tombol */
+    .custom-cursor.hover {
+        width: 50px;
+        height: 50px;
+        background-color: rgba(47, 107, 255, 0.1);
+        border-color: rgba(47, 107, 255, 0.4);
+    }
+
+    /* Efek mengecil layaknya ditekan (touch) saat mouse di-klik */
+    .custom-cursor.click {
+        width: 24px;
+        height: 24px;
+        background-color: rgba(47, 107, 255, 0.6);
+    }
+}
+
+/* Sembunyikan elemen bulatan ini sepenuhnya di HP/Tablet */
+@media (pointer: coarse) {
+    .custom-cursor {
+        display: none !important;
     }
 }
 

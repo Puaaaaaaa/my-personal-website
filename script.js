@@ -351,3 +351,46 @@ if (contactForm) {
         }
     });
 }
+
+// ==========================================
+// FITUR CUSTOM CURSOR (GAYA FIGMA PROTOTYPE)
+// ==========================================
+const cursor = document.getElementById('customCursor');
+
+// Hanya aktifkan script jika perangkat menggunakan mouse
+if (cursor && window.matchMedia("(pointer: fine)").matches) {
+    
+    // 1. Buat bulatan mengikuti pergerakan koordinat mouse
+    document.addEventListener('mousemove', (e) => {
+        cursor.style.display = 'block'; 
+        // Menggunakan transform translate agar gerakan jauh lebih mulus tanpa delay
+        cursor.style.transform = `translate(calc(${e.clientX}px - 50%), calc(${e.clientY}px - 50%))`;
+    });
+
+    // 2. Sembunyikan bulatan jika mouse keluar dari jendela browser
+    document.addEventListener('mouseleave', () => {
+        cursor.style.display = 'none';
+    });
+
+    // 3. Tambahkan efek klik (mengecil)
+    document.addEventListener('mousedown', () => cursor.classList.add('click'));
+    document.addEventListener('mouseup', () => cursor.classList.remove('click'));
+
+    // 4. Tambahkan efek hover (membesar) pada semua elemen interaktif
+    const clickableElements = document.querySelectorAll(`
+        a, button, .btn-primary, .btn-secondary, .btn-submit, .btn-outline, 
+        .gallery-item img, .lang-switch, .theme-switch, .hamburger, .close-lightbox
+    `);
+    
+    clickableElements.forEach(el => {
+        el.addEventListener('mouseenter', () => cursor.classList.add('hover'));
+        el.addEventListener('mouseleave', () => cursor.classList.remove('hover'));
+    });
+    
+    // 5. Samarkan bulatan saat pengunjung mengisi form kontak
+    const textElements = document.querySelectorAll('input, textarea');
+    textElements.forEach(el => {
+        el.addEventListener('mouseenter', () => cursor.style.opacity = '0');
+        el.addEventListener('mouseleave', () => cursor.style.opacity = '1');
+    });
+}
