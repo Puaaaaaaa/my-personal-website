@@ -81,6 +81,10 @@ body {
     color: #2F6BFF;
 }
 
+.hamburger {
+    display: none; 
+}
+
 .hero-section {
     display: flex;
     justify-content: space-between;
