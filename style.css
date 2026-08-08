@@ -1232,13 +1232,13 @@ body.dark-mode .portfolio-card a:hover {
 /* Hanya terapkan jika perangkat menggunakan mouse (Desktop/Laptop) */
 @media (pointer: fine) {
     /* Sembunyikan kursor panah bawaan di semua elemen yang bisa diklik */
-    body, a, button, .gallery-item, .lang-switch, .theme-switch, .hamburger, .close-lightbox {
+    body, a, button, label, .gallery-item, .lang-switch, .theme-switch, .hamburger, .close-lightbox {
         cursor: none !important;
     }
     
     /* Kembalikan kursor teks saat diarahkan ke form input agar pengunjung tidak bingung */
     input, textarea {
-        cursor: text !important;
+        cursor: none !important;
     }
 
     .custom-cursor {

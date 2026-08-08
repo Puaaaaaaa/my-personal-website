@@ -387,10 +387,4 @@ if (cursor && window.matchMedia("(pointer: fine)").matches) {
         el.addEventListener('mouseleave', () => cursor.classList.remove('hover'));
     });
     
-    // 5. Samarkan bulatan saat pengunjung mengisi form kontak
-    const textElements = document.querySelectorAll('input, textarea');
-    textElements.forEach(el => {
-        el.addEventListener('mouseenter', () => cursor.style.opacity = '0');
-        el.addEventListener('mouseleave', () => cursor.style.opacity = '1');
-    });
 }
